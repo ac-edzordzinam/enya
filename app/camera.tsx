@@ -39,7 +39,6 @@ export default function CameraScreen() {
         const photo = await cameraRef.current.takePictureAsync({
           quality: 0.8,
           base64: true,
-          skipProcessing: false,
         });
         
         // Navigate back to home with the captured image
