@@ -104,7 +104,3 @@ The app requires:
 - TypeScript for type safety
 - Modern React Native patterns
 - Responsive design for various screen sizes
-
-## License
-
-This project is for demonstration purposes. Please ensure compliance with Xion blockchain API terms of service when using in production. 
