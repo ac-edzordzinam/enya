@@ -10,19 +10,22 @@
     "setup": "node setup-env.js"
   },
   "dependencies": {
+    "@reclaimprotocol/js-sdk": "^4.3.3",
+    "axios": "^1.6.2",
     "expo": "~53.0.0",
+    "expo-camera": "~16.1.11",
+    "expo-constants": "~17.1.7",
+    "expo-crypto": "~14.1.5",
+    "expo-file-system": "~18.1.11",
+    "expo-image-picker": "~16.1.4",
+    "expo-linking": "~7.1.7",
+    "expo-router": "~5.1.4",
+    "expo-splash-screen": "~0.30.10",
     "expo-status-bar": "~2.2.3",
+    "expo-updates": "~0.28.17",
     "react": "19.0.0",
     "react-native": "0.79.5",
-    "expo-router": "~5.1.4",
-    "expo-image-picker": "~16.1.4",
-    "expo-camera": "~16.1.11",
-    "expo-file-system": "~18.1.11",
-    "expo-crypto": "~14.1.5",
-    "expo-linking": "~7.1.7",
-    "expo-constants": "~17.1.7",
-    "expo-splash-screen": "~0.30.10",
-    "axios": "^1.6.2"
+    "react-native-url-polyfill": "^2.0.0"
   },
   "devDependencies": {
     "@babel/core": "^7.25.0",
@@ -30,4 +33,4 @@
     "typescript": "~5.8.3"
   },
   "private": true
-} 
+}

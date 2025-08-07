@@ -29,7 +29,12 @@
       "permissions": [
         "android.permission.CAMERA",
         "android.permission.READ_EXTERNAL_STORAGE",
-        "android.permission.WRITE_EXTERNAL_STORAGE"
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO"
       ]
     },
     "web": {
@@ -51,6 +56,18 @@
         }
       ]
     ],
-    "scheme": "xion-image-validator"
+    "scheme": "xion-image-validator",
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "05c87d00-6a63-4edb-a625-bb959a2f2efa"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/05c87d00-6a63-4edb-a625-bb959a2f2efa"
+    }
   }
-} 
+}
